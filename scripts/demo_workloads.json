@@ -1,0 +1,6 @@
+{
+  "profile": "synthetic",
+  "arrival_rate_rps": 10,
+  "prompt_len_mean": 512,
+  "completion_len_mean": 128
+}

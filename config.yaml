@@ -1,0 +1,8 @@
+engine: vllm            # or: tgi
+dtype: float16          # bf16 | float16 | int8
+tensor_parallel_size: 1
+kv_cache_dtype: fp16     # fp8 | fp16 | int8
+max_batch_size: 32
+targets:
+  qos_p99_ms: 300
+  throughput_tps: 100
